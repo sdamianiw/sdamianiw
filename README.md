@@ -1,6 +1,6 @@
 # Sebastián Damiani Wolf
 
-Applied AI engineer, chemical engineer by training. I build agentic systems, RAG pipelines and LLM automation for industry and energy, and I ship them myself, down to the parsers and the Docker files, into the environment where the data lives: the forward-deployed part of the job. Currently at Dominion Global in Essen, Germany, a Chilean in German industrial contexts.
+Applied AI engineer, chemical engineer by training. I build agentic systems, RAG pipelines and LLM automation for industry and energy, and I ship them myself, down to the parsers and the Docker files, into the environment where the data lives: the forward-deployed part of the job. At Dominion Global until 31 December 2026, based in Santiago, Chile, a Chilean in German industrial contexts.
 
 ## Selected work
 
@@ -14,7 +14,7 @@ Receipt: with Haiku or Sonnet writing the summary, Langfuse's open source prompt
 Stack: Python standard library plus the Claude Code CLI; tests recompute the published tables from the stored runs. Built with Claude Code. MIT.
 
 **[chemtrace](https://github.com/sdamianiw/chemtrace)**: Local-first Scope 1-2 carbon accounting for German industrial SMEs facing CSRD reporting. It parses energy invoices and SAP CSV exports, computes CO2e, and answers questions over the data.  
-Receipt: runs with zero cloud dependencies and zero API keys; exports to the EFRAG VSME Digital Template v1.2.0; 155 tests gate every PR.  
+Receipt: runs with zero cloud dependencies and zero API keys; exports to the EFRAG VSME Digital Template v1.2.0; 155 tests.  
 Stack: Python 3.11, Ollama (`llama3.2:3b`), ChromaDB, `all-MiniLM-L6-v2` embeddings, Docker Compose. MIT.
 
 **[pollagol-sim](https://github.com/sdamianiw/pollagol-sim)**: Dixon-Coles bivariate Poisson forecaster for the 2026 World Cup. The optimizer maximizes expected points under the pool's scoring rubric instead of picking the modal scoreline.  
@@ -38,4 +38,4 @@ Stack: Expo SDK 54, React Native 0.81.5, TypeScript, Supabase Edge Function call
 ## Elsewhere
 
 LinkedIn: [Sebastián Damiani Wolf](https://www.linkedin.com/in/sebasti%C3%A1n-damiani-wolf-753b95251)  
-Essen, Germany.
+Santiago, Chile.
